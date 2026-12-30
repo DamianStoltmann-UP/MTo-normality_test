@@ -1,0 +1,19 @@
+dataset,n,mode,group,description,skewness,excess,mto_reject,benchmark_reject,total_reject,ar1_phi,rank,lag1
+USArrests,50,iid,regional,Assault (all states),0.234409590554,-1.05384800926,7,3,10,,,
+swiss,47,iid,regional,Fertility (all districts),-0.486286360604,0.58905863124,0,0,0,,,
+mtcars,32,ols,cross,mpg ~ wt,0.701132236075,0.0686001085343,0,0,0,,2,
+longley,16,ols,ordered_ols,Employed ~ GNP.deflator + GNP + Unemployed + Armed.Forces + Population + Year,0.464740076147,-0.298889947944,0,0,0,,7,-0.370680519022
+LifeCycleSavings,50,ols,cross,sr ~ pop15 + pop75 + dpi + ddpi,0.248621135001,0.20117766702,0,0,0,,5,
+Grunfeld,20,ols,ordered_ols,firm 1: inv ~ value + capital,-0.0733600607979,-1.22489044279,0,0,0,,3,0.473829655117
+freeny,37,ar1,time,AR(1) on first differences of recorded revenue y (all 39 quarters),0.0620939484233,1.92108472671,0,0,0,-0.386626354611,,-0.0374178828484
+airmiles,22,ar1,time,AR(1) on annual log growth (all 24 years),0.0282363979948,0.105159426311,0,0,0,0.384175267075,,0.17042501664
+JohnsonJohnson,19,ar1,time,AR(1) on annual log growth of fourth quarter observations (21 levels),0.710131699351,0.810463737779,0,0,0,-0.254322687886,,0.00208804635731
+austres,20,ar1,time,AR(1) on annual log growth of fourth quarter observations (22 levels),-0.783475489785,0.334042102201,0,0,0,0.49773561584,,0.0663998743004
+UKgas,25,ar1,time,AR(1) on annual log growth of fourth quarter observations (27 levels),3.14533444083,12.2718816247,16,8,24,0.0100514106743,,-0.00534597002806
+BJsales,20,ar1,time,"AR(1) on log growth, first 22 levels",0.436185724251,-0.0433822607695,0,0,0,0.222635445007,,-0.000351980224607
+attitude,30,ols,cross,rating ~ complaints + privileges + learning + raises + critical + advance,-0.0852385435348,-0.945883167117,0,0,0,,7,
+stackloss,21,ols,ordered_ols,stack.loss ~ Air.Flow + Water.Temp + Acid.Conc.,-0.207995329749,0.489059264695,0,0,0,,4,0.1094850216
+trees,31,ols,cross,log(Volume) ~ log(Girth) + log(Height),-0.413413104858,-0.158369752882,0,0,0,,3,
+cars,50,ols,cross,dist ~ speed,0.912663249006,1.11944425394,5,6,11,,2,
+PlantGrowth,10,iid,experiment,"weight, control group",0.320974975037,-0.229125123186,0,0,0,,,
+ToothGrowth,10,iid,experiment,"len, OJ, dose = 0.5",0.60849366864,-0.781107060464,2,1,3,,,

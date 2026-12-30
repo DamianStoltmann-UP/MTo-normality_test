@@ -1,0 +1,25 @@
+archive_test,paper_test,simulation_tail,conventional_tail
+"Nar (0, 1)","MTo(0,1)",upper,upper
+"Nar (0, 0)","MTo(0,0)",upper,upper
+"Nar (1, 0)","MTo(1,0)",upper,upper
+"Nar (1, 1)","MTo(1,1)",upper,upper
+"Hazen (0.5, 0.5)","MTo(0.5,0.5)",upper,upper
+"Bloom (0.375, 0.375)","MTo(0.375,0.375)",upper,upper
+"Filliben (0.3175, 0.3175)","MTo(0.3175,0.3175)",upper,upper
+"Beta (0.3, 0.3)","MTo(0.3,0.3)",upper,upper
+"Prawie_nar (0.9, 0)","MTo(0.9,0)",upper,upper
+"Prawie_nar (0, 0.9)","MTo(0,0.9)",upper,upper
+"Prawie_nar (0.9, 0.9)","MTo(0.9,0.9)",upper,upper
+"Prawie_nar (0.1, 0.1)","MTo(0.1,0.1)",upper,upper
+"Prawie_nar (0.9, 0.1)","MTo(0.9,0.1)",upper,upper
+"Prawie_nar (0.1, 0.9)","MTo(0.1,0.9)",upper,upper
+"Prawie_nar (0, 0.1)","MTo(0,0.1)",upper,upper
+"Prawie_nar (0.1, 0)","MTo(0.1,0)",upper,upper
+Shapiro-Wilk,SW,upper,lower
+Shapiro-Francia,SF,upper,lower
+Jarque-Bera,JB,upper,upper
+KS-Lilliefors,KS-LF,upper,upper
+Anderson-Darling,AD,upper,upper
+Cramer-von-Mises,CVM,upper,upper
+Watson,WAT,upper,upper
+Kuiper,KUI,upper,upper

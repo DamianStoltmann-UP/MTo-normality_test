@@ -1,0 +1,96 @@
+Design: 285 alternatives, 16 families, 8 structural groups, 9 sample sizes, 24 tests.
+Archived: 61,560 powers; 216 null frequencies; 216 full-precision critical values.
+Exact R generator calls verified for all 285 alternatives.
+
+Alternative count by family:
+family
+ES        9
+P        24
+NM       24
+NDPC     24
+PCM      24
+LM       24
+SB       21
+SU       21
+EECK      6
+EP        6
+SPCN1    21
+SPCN2    24
+NLM      24
+GG       21
+BEP       6
+BSPN      6
+
+Leading means by n:
+             best_MTo  mean_MTo best_benchmark  mean_benchmark  gap_benchmark_minus_MTo_pp
+n                                                                                         
+10       MTo(0.3,0.3)    0.1431             SW          0.1448                      0.1682
+20       MTo(0.5,0.5)    0.2219             AD          0.2289                      0.6936
+30   MTo(0.375,0.375)    0.2756             SW          0.2878                      1.2258
+40       MTo(0.5,0.5)    0.3177             SW          0.3328                      1.5109
+50       MTo(0.9,0.9)    0.3519             SW          0.3706                      1.8708
+75           MTo(1,1)    0.4150             SW          0.4389                      2.3953
+100      MTo(0.9,0.9)    0.4618             SW          0.4887                      2.6925
+150          MTo(1,1)    0.5264             SW          0.5581                      3.1697
+200  MTo(0.375,0.375)    0.5712             SW          0.6023                      3.1162
+
+Gaussian size range: 0.048 0.0518
+Groups led by an MTo variant: {10: 7, 20: 6, 30: 5, 40: 4, 50: 3, 75: 3, 100: 3, 150: 0, 200: 0}
+
+Primary mean ranking:
+                    mean_primary
+test                            
+SW                        0.2728
+AD                        0.2719
+MTo(0.3,0.3)              0.2616
+CVM                       0.2615
+MTo(0.375,0.375)          0.2615
+MTo(0.5,0.5)              0.2615
+MTo(0.3175,0.3175)        0.2613
+SF                        0.2611
+MTo(0.1,0.1)              0.2608
+MTo(0.1,0)                0.2605
+MTo(0,0.1)                0.2603
+MTo(0,0)                  0.2601
+WAT                       0.2590
+MTo(0.9,0.9)              0.2589
+MTo(0.9,0.1)              0.2581
+MTo(1,1)                  0.2578
+MTo(0.9,0)                0.2573
+MTo(0.1,0.9)              0.2569
+MTo(1,0)                  0.2561
+MTo(0,0.9)                0.2559
+MTo(0,1)                  0.2547
+KUI                       0.2490
+KS-LF                     0.2330
+JB                        0.1877
+
+Joint-maxima counts:
+                    maxima_n10  maxima_n20  maxima_n30  maxima_n40  maxima_n50  maxima_n75  maxima_n100  maxima_n150  maxima_n200
+test                                                                                                                             
+MTo(0,1)                    58          61          51          57          54          57           47           65           67
+MTo(0,0)                    36          46          25          37          32          53           48           62           66
+MTo(1,0)                    52          54          42          38          39          37           43           59           63
+MTo(1,1)                     8          11          12          16          21          29           31           54           58
+MTo(0.5,0.5)                 0           3           3           8          12          23           31           46           55
+MTo(0.375,0.375)             1           2           3           8          15          23           27           47           56
+MTo(0.3175,0.3175)           1           1           3           9          14          22           29           47           56
+MTo(0.3,0.3)                 2           2           3           8          14          24           32           47           54
+MTo(0.9,0)                  13          12           5          15          21          32           32           50           59
+MTo(0,0.9)                  25          13          14          13          20          22           34           51           61
+MTo(0.9,0.9)                 2           1           6           7          12          21           30           48           54
+MTo(0.1,0.1)                 1           1           7           9          22          25           31           47           56
+MTo(0.9,0.1)                14           1           4           9          13          24           27           50           54
+MTo(0.1,0.9)                 1           2           7          11          18          24           30           47           57
+MTo(0,0.1)                  16           7          25          20          27          26           35           50           65
+MTo(0.1,0)                   5           6          12          14          15          26           32           52           57
+SW                           8          15          39          45          60          78           94          110          126
+SF                           2          21          27          35          44          48           63           74           87
+JB                          47          41          40          46          38          57           58           73           83
+KS-LF                        0           0           4           3           8          16           23           35           50
+AD                           0           3          10          17          19          29           37           65           65
+CVM                          0           1           3           6          12          21           29           49           55
+WAT                          1           2           6           9          20          37           45           66           73
+KUI                          2           4           6          11          13          23           26           51           56
+
+Passed all checks: 432 recorded empirical decisions, 48 rejections, 72 independent calibration decisions, 18 source checksums.

@@ -1,0 +1,4 @@
+PASS: exact decimal equality of 61,776 archived frequencies and all 216 full-precision critical values.
+Analizy MTo.txt: SHA-256 806bb02c15c910e28377a7c6edcc25e08173df8c995d4d5ee31f226d7147aa15
+critical_values_cache_MTo.csv: SHA-256 a272e292ea892efe508ae9d2c8fefdc80ee8b4f55d498c32869872ea72755578
+Audit passed: 216 printed mean powers, 216 printed critical values, 216 maxima counts, all original table rows and all 285 appendix parameter vectors.
