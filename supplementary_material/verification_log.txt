@@ -1,0 +1,66 @@
+Alternative configurations per family:
+family
+ES        9
+P        24
+NM       24
+NDPC     24
+PCM      24
+LM       24
+SB       21
+SU       21
+EECK      6
+EP        6
+SPCN1    21
+SPCN2    24
+NLM      24
+BSSN     24
+B        21
+GG       21
+BEP       6
+BSPN      6
+Null rejection frequency ranges:
+10 0.0489 0.0512
+20 0.0489 0.0516
+
+Mean powers and counts of joint maxima:
+                    mean_n10  mean_n20  maxima_n10  maxima_n20
+MTo(0,1)            0.137819  0.226715          63          65
+MTo(0,0)            0.150029  0.236878          51          70
+MTo(1,0)            0.134081  0.223104          54          54
+MTo(1,1)            0.135134  0.223511           9          13
+MTo(0.5,0.5)        0.145222  0.233703           0           4
+MTo(0.375,0.375)    0.147142  0.234238           1           3
+MTo(0.3175,0.3175)  0.147747  0.234373           1           1
+MTo(0.3,0.3)        0.148603  0.234622           3           2
+MTo(0.9,0)          0.136246  0.225311          14          13
+MTo(0,0.9)          0.140765  0.228332          26          13
+MTo(0.9,0.9)        0.137208  0.225101           2           1
+MTo(0.1,0.1)        0.148950  0.235723           1           1
+MTo(0.9,0.1)        0.138405  0.225869          15           2
+MTo(0.1,0.9)        0.140693  0.228966           1           2
+MTo(0,0.1)          0.150078  0.235717          26           9
+MTo(0.1,0)          0.149062  0.236190           5           7
+SW                  0.150199  0.239790          13          23
+SF                  0.137593  0.221631           2          21
+JB                  0.100285  0.143589          48          41
+KS--LF              0.127860  0.203348           3           0
+AD                  0.148752  0.240964           1           4
+CVM                 0.144840  0.232785           0           1
+W                   0.145345  0.231541           1           2
+K                   0.142127  0.224067           2           4
+n=10: 12 configurations have tied maxima; 95 high-overlap labels
+AD              0.071994
+SW              0.071859
+MTo(0.3,0.3)    0.071842
+MTo(0,0)        0.071573
+MTo(0,0.1)      0.071541
+dtype: float64
+n=20: 6 configurations have tied maxima; 95 high-overlap labels
+SW              0.104014
+AD              0.103589
+MTo(0.5,0.5)    0.100708
+MTo(0,0)        0.100671
+CVM             0.100400
+dtype: float64
+
+All numerical checks passed, including the 432 empirical decisions, 72 independent checks and source file checksums.
